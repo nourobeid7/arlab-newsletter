@@ -93,6 +93,12 @@
 <div class="shell">
   <aside class="rail">
     <div class="m-cell">
+      <button class="m-pill" type="button" data-ym="2026-12" data-first-iso="2026-12-08" aria-label="December 2026">Dec<span class="m-y">&rsquo;26</span></button>
+      <div class="weeks-grp" data-ym="2026-12">
+      <div class="w-row"><button class="w-pill" type="button" data-iso="2026-12-08" aria-label="Dec 8, 2026">Dec 8</button></div>
+      </div>
+    </div>
+    <div class="m-cell">
       <button class="m-pill" type="button" data-ym="2026-11" data-first-iso="2026-11-24" aria-label="November 2026">Nov<span class="m-y">&rsquo;26</span></button>
       <div class="weeks-grp" data-ym="2026-11">
       <div class="w-row"><button class="w-pill" type="button" data-iso="2026-11-24" aria-label="Nov 24, 2026">Nov 24</button></div>
@@ -151,6 +157,243 @@
   </aside>
 
   <main class="stage">
+    <div class="panel" data-iso="2026-12-08">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,400&family=Inter:wght@300;400;500&display=swap');
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --bg:#08080b;
+    --txt:#f7f7fa;--txt2:#b2b2bb;--txt3:#76767f;
+    --glass:rgba(255,255,255,0.045);--glass-h:rgba(255,255,255,0.08);
+    --edge:rgba(255,255,255,0.12);--edge-h:rgba(255,255,255,0.26);
+    --disp:'Fraunces',serif;--sans:'Inter',sans-serif;
+  }
+  body{background:var(--bg)}
+  .nl{font-family:var(--sans);max-width:680px;margin:0 auto;background:var(--bg);color:var(--txt);position:relative;overflow:hidden;font-weight:300}
+  .bgwrap{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+  .glow{position:absolute;border-radius:50%;filter:blur(110px)}
+  .g1{width:460px;height:460px;top:-120px;left:50%;transform:translateX(-50%);background:radial-gradient(circle,rgba(140,120,255,0.13),transparent 70%)}
+  .g2{width:380px;height:380px;top:760px;left:-140px;background:radial-gradient(circle,rgba(90,170,255,0.10),transparent 70%)}
+  .g3{width:420px;height:420px;top:1700px;right:-160px;background:radial-gradient(circle,rgba(255,150,210,0.08),transparent 70%)}
+  .g4{width:400px;height:400px;top:2650px;left:-150px;background:radial-gradient(circle,rgba(120,200,255,0.08),transparent 70%)}
+  .grain{position:absolute;inset:0;opacity:0.5;mix-blend-mode:overlay;background-image:radial-gradient(rgba(255,255,255,0.04) 0.5px,transparent 0.5px);background-size:3px 3px}
+  .layer{position:relative;z-index:1}
+
+  .hero{height:360px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 32px}
+  .pill{font-size:9px;letter-spacing:0.28em;text-transform:uppercase;color:var(--txt);background:var(--glass);border:1px solid var(--edge);border-radius:30px;padding:7px 16px;margin-bottom:22px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 rgba(255,255,255,0.22),0 4px 18px rgba(0,0,0,0.3)}
+  .kick{font-size:9.5px;letter-spacing:0.46em;text-transform:uppercase;color:var(--txt2);margin-bottom:22px;font-weight:400}
+  .mast{font-family:var(--disp);font-weight:300;font-size:62px;line-height:0.94;color:#fff;letter-spacing:-0.01em}
+  .mast em{font-style:italic;font-weight:400}
+  .seal{margin-top:28px;display:flex;align-items:center;gap:16px}
+  .seal-l,.seal-r{width:48px;height:1px;background:var(--edge)}
+  .seal-t{font-size:9px;letter-spacing:0.3em;color:var(--txt2);text-transform:uppercase}
+
+  .body{padding:0 24px 50px}
+  .sec{margin:46px 0 16px}
+  .sec-rule{display:flex;align-items:baseline;gap:12px}
+  .sec-no{font-family:var(--disp);font-style:italic;font-size:16px;color:var(--txt2)}
+  .sec-t{font-family:var(--disp);font-weight:300;font-size:25px;color:var(--txt)}
+  .sec-t em{font-style:italic}
+  .sec-l{flex:1;height:1px;background:var(--edge)}
+  .sec-k{font-size:8.5px;letter-spacing:0.28em;text-transform:uppercase;color:var(--txt3);margin-top:8px;margin-left:28px;font-weight:400}
+
+  .glass{position:relative;background:linear-gradient(135deg,rgba(255,255,255,0.07),rgba(255,255,255,0.02));backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%);border:1px solid var(--edge);border-radius:24px;padding:20px 22px;margin-bottom:12px;box-shadow:inset 0 1px 0 rgba(255,255,255,0.25),inset 0 -1px 0 rgba(255,255,255,0.05),0 14px 40px rgba(0,0,0,0.4);transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s,border-color .4s}
+  .glass:hover{transform:translateY(-3px);border-color:var(--edge-h);box-shadow:inset 0 1px 0 rgba(255,255,255,0.35),0 20px 50px rgba(0,0,0,0.5)}
+
+  .sig-h{font-family:var(--disp);font-weight:400;font-size:20px;color:var(--txt);line-height:1.2;margin-bottom:7px}
+  .sig-l{font-size:12.5px;color:var(--txt2);line-height:1.55}
+  .sig-l b{color:var(--txt);font-weight:400}
+  .sig-use{font-size:10px;line-height:1.5;color:var(--txt);margin-top:11px;letter-spacing:0.1em;text-transform:uppercase}
+  .sig-use::before{content:'arlab use \00b7  ';color:var(--txt3)}
+
+  .nx{display:flex;gap:18px;align-items:baseline;padding:6px 2px 14px}
+  .nx-cat{flex:0 0 120px;font-family:var(--disp);font-weight:300;font-size:17px;line-height:1.05;color:var(--txt)}
+  .nx-l{font-size:13.5px;font-weight:500;color:var(--txt);line-height:1.3;margin-bottom:3px}
+  .nx-s{font-size:11.5px;color:var(--txt2);line-height:1.5}
+
+  .ud-top,.lab-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;gap:10px}
+  .ud-name,.lab-name{font-family:var(--disp);font-size:18px;font-weight:400;color:var(--txt)}
+  .ud-cls,.lab-tag{font-size:8px;letter-spacing:0.18em;text-transform:uppercase;color:var(--txt3);white-space:nowrap;border:1px solid var(--edge);border-radius:30px;padding:4px 9px}
+  .ud-d,.lab-d{font-size:12px;line-height:1.55;color:var(--txt2)}
+  .ud-d b,.lab-d b{color:var(--txt);font-weight:400}
+  .lab-link{color:var(--txt);text-decoration:none;border-bottom:1px solid var(--edge-h)}
+
+  .tl2{display:flex;align-items:baseline;gap:14px;padding:13px 2px}
+  .tl2-i{font-family:var(--disp);font-style:italic;font-size:14px;color:var(--txt3);flex:0 0 26px}
+  .tl2-n{font-size:14px;font-weight:500;color:var(--txt);white-space:nowrap}
+  .tl2-o{font-size:11.5px;color:var(--txt2);flex:1}
+  .tl2-go{font-size:8.5px;letter-spacing:0.14em;text-transform:uppercase;color:var(--txt);text-decoration:none;white-space:nowrap;border:1px solid var(--edge);border-radius:30px;padding:5px 11px}
+
+  .pg{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+  .pk{font-size:8px;letter-spacing:0.18em;text-transform:uppercase;color:var(--txt3);margin-bottom:7px}
+  .pn{font-family:var(--disp);font-size:18px;font-weight:400;color:var(--txt);margin-bottom:3px}
+  .ps{font-size:11px;color:var(--txt2);line-height:1.45}
+
+  .pat{padding:14px 0;border-top:1px solid var(--edge)}
+  .pat:first-child{border-top:none}
+  .pat-tag{font-size:8px;letter-spacing:0.2em;text-transform:uppercase;color:var(--txt3);margin-bottom:7px}
+  .pat-h{font-family:var(--disp);font-weight:400;font-size:19px;color:var(--txt);margin-bottom:6px;line-height:1.2}
+  .pat-d{font-size:12px;line-height:1.6;color:var(--txt2)}
+  .pat-d b{color:var(--txt);font-weight:400}
+
+  .ti{display:flex;gap:16px;align-items:flex-start;padding:7px 2px 14px}
+  .ti-n{flex:0 0 24px;font-family:var(--disp);font-style:italic;font-size:20px;color:var(--txt3);line-height:1}
+  .ti-t{font-size:13.5px;font-weight:500;color:var(--txt);margin-bottom:3px}
+  .ti-d{font-size:11.5px;color:var(--txt2);line-height:1.5}
+
+  .foot{margin-top:22px;padding:28px;display:flex;justify-content:space-between;align-items:center}
+  .fb{font-family:var(--disp);font-weight:300;font-size:18px;color:var(--txt);letter-spacing:0.08em}
+  .fb em{font-style:italic}
+  .fn{font-size:8.5px;color:var(--txt3);text-align:right;line-height:1.8;letter-spacing:0.14em;text-transform:uppercase}
+</style>
+
+<div class="nl">
+  <div class="bgwrap">
+    <div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div><div class="glow g4"></div>
+    <div class="grain"></div>
+  </div>
+
+  <div class="layer">
+
+    <div class="hero">
+      <div class="pill">Beta</div>
+      <div class="kick">ARlab Intelligence</div>
+      <div class="mast">Wissam's<br><em>Newsletter</em></div>
+      <div class="seal"><span class="seal-l"></span><span class="seal-t">08 · 12 · 2026</span><span class="seal-r"></span></div>
+    </div>
+
+    <div class="body">
+
+      <div class="sec"><div class="sec-rule"><span class="sec-no">I</span><span class="sec-t">The <em>Signals</em></span><span class="sec-l"></span></div><div class="sec-k">the fast read &mdash; one move each</div></div>
+
+      
+      <div class="glass"><div class="sig-h">Amazon shipped its first open-weight model and put a US flag back on the leaderboard.</div><div class="sig-l"><b>Amazon Ergo</b> dropped Dec 1 at AWS re:Invent — a <b>1.1-trillion-parameter</b> agentic MoE (55B active, 1M context) with official MXFP4, MXFP8 and BF16 weights on Hugging Face and inference at <b>2,200 tokens/sec</b> on Trainium. For the first time a US hyperscaler is competing with Qwen and MiniMax on the open-weights board, not on a closed API.</div><div class="sig-use">add ergo as the fallback sovereign lane on every gcc rfp.</div></div>
+      
+      <div class="glass"><div class="sig-h">Alibaba&#39;s HappyWan generates 45-second AI video with native sound in one pass.</div><div class="sig-l">Alibaba's <b>HappyWan</b> launched Dec 8 on fal at <b>$0.05 per second</b> — up to <b>45 seconds of 1080p video with dialogue, music, and sound effects generated jointly</b>, no separate audio step. That is longer than the average Instagram ad and cheaper than hiring a voice actor for one.</div><div class="sig-use">reprice the short-form video sku around a 45-second hero.</div></div>
+      
+      <div class="glass"><div class="sig-h">Alibaba opened the Qwen4 generation under Apache 2.0.</div><div class="sig-l"><b>Qwen4-35B-A3B</b> landed Dec 4 as the first open-weights Qwen4 model — Apache 2.0, <b>1M-token context</b>, day-one llama.cpp support and official quants. It is the first genuinely production-grade frontier model that we can run on-prem for a Saudi ministry without a US cloud contract in sight.</div><div class="sig-use">make qwen4-35b the default on-prem model in the pitch deck.</div></div>
+      
+      <div class="glass"><div class="sig-h">AWS gave every AI agent its own IAM identity and spending limit.</div><div class="sig-l">At re:Invent on Dec 2, <b>Amazon Bedrock AgentCore</b> previewed per-agent IAM identities with attestation, short-lived credentials and spending caps enforced at the runtime. Agents are no longer users borrowing a session — they are legal principals with their own line of credit.</div><div class="sig-use">ship a per-agent iam clause in every always-on sow this week.</div></div>
+      
+      <div class="glass"><div class="sig-h">The UAE put AI governance into federal law and opened a public lab the same day.</div><div class="sig-l">On Dec 8 the UAE issued a <b>Federal Decree-Law regulating AI systems in federal entities</b> with mandatory human oversight, and launched <b>Mira Lab</b> at GITEX to let the public shape AI-powered government services. Dubai simultaneously showcased AI villa permits issued 'in seconds.' Compliance is now a line item in every GCC government pitch.</div><div class="sig-use">add a &#39;mira-compliant&#39; tier to the government pitch tree.</div></div>
+      
+      <div class="glass"><div class="sig-h">Higgsfield is closing on a $15B valuation — the AI video stack keeps minting unicorns.</div><div class="sig-l"><b>Higgsfield</b> is nearing a <b>$15B</b> valuation this week on a Series B extension past <b>$1.5B</b>, roughly <b>3× its August mark</b>. The capital stack behind generative video now rivals the model labs — which means our partner leverage is still growing, not peaking.</div><div class="sig-use">lock a creator-tier deal with higgsfield before the price resets.</div></div>
+      
+
+      <div class="sec"><div class="sec-rule"><span class="sec-no">II</span><span class="sec-t">Coming <em>Next</em></span><span class="sec-l"></span></div><div class="sec-k">where to place bets</div></div>
+
+      <div class="glass">
+        
+        <div class="nx"><div class="nx-cat">Smart Glasses</div><div><div class="nx-l">Xiaomi puts the Ray-Ban Meta on notice with 4K vlogging and eye tracking.</div><div class="nx-s">The <b>Xiaomi AI Glasses Pro</b> launches <b>Dec 10</b> with a bigger sensor, on-device eye tracking, and 4K video capture — the first serious Chinese answer to the Meta-EssilorLuxottica lock-in.</div></div></div>
+        
+        <div class="nx"><div class="nx-cat">Sovereign AI</div><div><div class="nx-l">HUMAIN&#39;s full AI stack goes live in Saudi this month.</div><div class="nx-s">The HUMAIN leadership telegraphed a <b>December</b> rollout of its enterprise AI stack ahead of a <b>HUMAIN+ consumer launch in Q1 2027</b> — the sovereign customer is about to start buying.</div></div></div>
+        
+        <div class="nx"><div class="nx-cat">AI Video</div><div><div class="nx-l">ByteDance drops Seedance 3.0 before year-end.</div><div class="nx-s">ByteDance is reportedly staging a late-December release of <b>Seedance 3.0</b> on Volcengine and BytePlus, pushing the 4K film-grade lane one more notch past HappyWan.</div></div></div>
+        
+        <div class="nx" style="padding-bottom:2px"><div class="nx-cat">Hardware</div><div><div class="nx-l">CES 2027 turns Las Vegas into a humanoid-robot showroom.</div><div class="nx-s"><b>Jan 6–9</b> in Vegas — LG, Hitachi, and a wave of Chinese labs are staging 'physical AI' demos, which will reset what Riyadh and Dubai clients ask for in Q1.</div></div></div>
+        
+      </div>
+
+      <div class="sec"><div class="sec-rule"><span class="sec-no">III</span><span class="sec-t"><em>Undisclosed</em></span><span class="sec-l"></span></div><div class="sec-k">top-secret projects in motion</div></div>
+
+      
+      <div class="glass"><div class="ud-top"><div class="ud-name">Tencent Hunyuan — HY4 default by 2027</div><span class="ud-cls">Restricted</span></div><div class="ud-d">An internal Tencent memo slashes the external-model quota for its product teams to <b>10%</b> and mandates <b>HY4 as the company-wide default by 2027</b>. The second-largest cloud in APAC is quietly closing its gate to OpenAI and Anthropic — expect Tencent-flavoured pricing to show up in our Gulf partners' RFPs within a quarter.</div></div>
+      
+      <div class="glass"><div class="ud-top"><div class="ud-name">Aleria — nine-figure VAST factory deal</div><span class="ud-cls">Emerging</span></div><div class="ud-d">On Dec 8 <b>Aleria</b> committed to run the <b>VAST AI Operating System</b> inside every sovereign AI factory it builds — a nine-figure, multi-year lock-in that signals the sovereign-AI buyers are standardising on a single OS layer. The window to be the approved creative vendor on that stack is narrow.</div></div>
+      
+      <div class="glass"><div class="ud-top"><div class="ud-name">Nvidia — the lawyer is in the subpoena chair</div><span class="ud-cls">Confidential</span></div><div class="ud-d">Jensen Huang's brief, unannounced walk-on at GTC DC on Dec 2 was overshadowed by a <b>fresh subpoena targeting Nvidia's top lawyer</b> over chip-smuggling to China. The optics around sanctioned compute just got harder for every GCC deployment that touches a Blackwell box.</div></div>
+      
+      <div class="glass"><div class="ud-top"><div class="ud-name">Meta Muse Charm — reviewers say the app already does the job</div><span class="ud-cls">Eyes only</span></div><div class="ud-d">The <b>$299 Muse Charm</b> started shipping Dec 1 with 12 months of Verizon 5G, but early reviews conclude it <b>offers little beyond Meta's smartphone app</b> and skips calls and video chat. A quiet signal that the 'post-phone AI gadget' category is not yet real — but the brand-pendant form factor is now cheap to fork.</div></div>
+      
+
+      <div class="sec"><div class="sec-rule"><span class="sec-no">IV</span><span class="sec-t">First of Its <em>Kind</em></span><span class="sec-l"></span></div><div class="sec-k">unreleased &amp; from the labs</div></div>
+
+      
+      <div class="glass"><div class="lab-top"><div class="lab-name">SplatWAM — Splatting World Action Models for Real-Time 3D Imagination</div><span class="lab-tag">Research</span></div><div class="lab-d">A world-action model that renders future rollouts as <b>3D Gaussian splats in real time</b>, so an agent can 'imagine' a scene it can also render inside a browser. This is the shortest line we've seen between a world model and the ARlab web-3D stack. <a class="lab-link" href="https://arxiv.org/abs/2611.33467" target="_blank">arxiv.org</a></div></div>
+      
+      <div class="glass"><div class="lab-top"><div class="lab-name">GaussianDiT — 3D Gaussian scene generation via spatial latent diffusion</div><span class="lab-tag">Research</span></div><div class="lab-d">First diffusion-transformer that generates native 3D Gaussian scenes without reconstructing a radiance field first — a cleaner route to <b>text-to-splat</b> than anything in the Three.js pipeline today. Published Dec 1, with a project page and code drops. <a class="lab-link" href="https://runyiyang.github.io/GaussianDiT/" target="_blank">runyiyang.github.io</a></div></div>
+      
+      <div class="glass"><div class="lab-top"><div class="lab-name">Molmo 3 — Ai2&#39;s open 3D-aware vision model</div><span class="lab-tag">Open weights</span></div><div class="lab-d">A <b>4B and 8B open-weight</b> vision-language family that reads depth and spatial structure, with <b>98.2% on robot-manipulation grounding</b> and native Hugging Face integration. Runs on a single GPU — perfect for the on-site, offline-mirror brand installations. <a class="lab-link" href="https://huggingface.co/allenai/Molmo3-8B" target="_blank">huggingface.co</a></div></div>
+      
+      <div class="glass"><div class="lab-top"><div class="lab-name">Amazon Ergo — Amazon&#39;s first open-weight model</div><span class="lab-tag">Open weights</span></div><div class="lab-d">A <b>1.1-trillion-parameter</b> agentic MoE (55B active) with a 1M-token window, shipped Dec 1 under the Ergo Open-Weights License with official MXFP4/MXFP8/BF16 variants. Runs at <b>2,200 tokens/sec</b> on Trainium — the first time AWS has fielded a weights-out answer to Qwen and Ergo-scale Chinese models. <a class="lab-link" href="https://huggingface.co/Amazon-FMR/Ergo" target="_blank">huggingface.co</a></div></div>
+      
+
+      <div class="sec"><div class="sec-rule"><span class="sec-no">V</span><span class="sec-t">Tools to <em>Check</em></span><span class="sec-l"></span></div><div class="sec-k">the sharp edge, not the basics</div></div>
+
+      <div class="glass" style="padding:8px 22px">
+        
+        <div class="tl2"><span class="tl2-i">i</span><span class="tl2-n">Alibaba HappyWan on fal</span><span class="tl2-o">45-second 1080p video generation with native dialogue, music and SFX, priced at $0.05/sec — the new short-form spec for brand reels.</span><a class="tl2-go" href="https://fal.ai/models/fal-ai/happywan" target="_blank">View</a></div>
+        
+        <div class="tl2"><span class="tl2-i">ii</span><span class="tl2-n">Qwen4-35B-A3B</span><span class="tl2-o">Apache 2.0 open weights, 1M-token context, day-one llama.cpp — the cleanest mid-size model to run on a sovereign box for a GCC ministry pitch.</span><a class="tl2-go" href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank">View</a></div>
+        
+        <div class="tl2"><span class="tl2-i">iii</span><span class="tl2-n">Amazon Ergo</span><span class="tl2-o">Amazon&#39;s first open-weight model (1.1T / 55B active) with a Trainium speed pass and an agentic coding bent — strong backbone for always-on brand agents.</span><a class="tl2-go" href="https://www.aboutamazon.com/amazon-ergo" target="_blank">View</a></div>
+        
+        <div class="tl2"><span class="tl2-i">iv</span><span class="tl2-n">Molmo 3 (Ai2)</span><span class="tl2-o">Open 4B/8B vision-language models with depth and 3D grounding that run on a single GPU — ideal for offline-mirror installations and smart-glass prototypes.</span><a class="tl2-go" href="https://huggingface.co/allenai/Molmo3-8B" target="_blank">View</a></div>
+        
+        <div class="tl2"><span class="tl2-i">v</span><span class="tl2-n">Vibe by Mistral (ex-Le Chat)</span><span class="tl2-o">Mistral just rebuilt its consumer app around the &lt;b&gt;Managed Agents&lt;/b&gt; stack — now the fastest way to spin a client-branded consumer agent with EU-hosted compliance.</span><a class="tl2-go" href="https://chat.mistral.ai/" target="_blank">View</a></div>
+        
+        <div class="tl2" style="padding-bottom:8px"><span class="tl2-i">vi</span><span class="tl2-n">ElevenLabs Flows (video + voice design)</span><span class="tl2-o">Flows now includes a &lt;b&gt;full in-canvas video editor and voice-design node&lt;/b&gt; — a single API call runs a whole audio-to-video pipeline, good enough to script interactive brand kiosks.</span><a class="tl2-go" href="https://elevenlabs.io/flows" target="_blank">View</a></div>
+        
+      </div>
+
+      <div class="sec"><div class="sec-rule"><span class="sec-no">VI</span><span class="sec-t">Partners &amp; <em>Hidden Gems</em></span><span class="sec-l"></span></div><div class="sec-k">small companies, big leverage</div></div>
+
+      <div class="glass" style="padding:18px 20px">
+        <div class="pg">
+          
+          <div><div class="pk">AI Video</div><div class="pn">Higgsfield</div><div class="ps">Closing in on a &lt;b&gt;$15B&lt;/b&gt; valuation this week as its Series B tops $1.5B — their editing-grade video model is the one agencies in the Gulf are already quietly licensing.</div></div>
+          
+          <div><div class="pk">World Models</div><div class="pn">Odyssey</div><div class="ps">Their foundation world model now controls robots, vehicles, and drones in real time — a natural partner for Qiddiya-style simulation and location-based entertainment pitches.</div></div>
+          
+          <div><div class="pk">Sovereign AI</div><div class="pn">Aleria</div><div class="ps">Just signed a nine-figure deal to run VAST&#39;s AI OS inside every sovereign AI factory it builds — the kind of infra partner that can land under a HUMAIN or G42 flag.</div></div>
+          
+          <div><div class="pk">Gaussian Splats</div><div class="pn">SculptForge</div><div class="ps">0.9.x now trains Gaussian splats from a phone video with a brush — the fastest path to turn a client&#39;s brand space into a browser-shippable splat scene.</div></div>
+          
+          <div><div class="pk">WebGPU 3D</div><div class="pn">SuperSplat / PlayCanvas</div><div class="ps">Their free WebGPU splat editor with streaming is the cleanest tool for hand-off between a site and a Vision Pro / Quest install — perfect for immersive brand sites.</div></div>
+          
+          <div><div class="pk">Open 3D Vision</div><div class="pn">Ai2 (Molmo 3)</div><div class="ps">A non-profit shipping open 3D-aware vision models that beat Gemini on depth on their own tests — a safer, auditable backbone for government-adjacent installations.</div></div>
+          
+        </div>
+      </div>
+
+      <div class="sec"><div class="sec-rule"><span class="sec-no">VII</span><span class="sec-t"><em>Patterns</em></span><span class="sec-l"></span></div><div class="sec-k">where the whole field is heading</div></div>
+
+      <div class="glass">
+        
+        <div class="pat"><div class="pat-tag">Global</div><div class="pat-h">The open-weight race just flipped Western — three sovereign-grade models shipped in one week.</div><div class="pat-d"><b>Amazon Ergo</b>, <b>Qwen4-35B-A3B</b> and <b>MiniMax M4</b> all landed between Dec 1 and Dec 4, with Ergo being Amazon's first ever weights-out release. The 'open means Chinese' shorthand of 2025 is over; from this week, buyers choose between three legal regimes, not two.</div></div>
+        
+        <div class="pat"><div class="pat-tag">Global</div><div class="pat-h">Every AI agent now needs an identity, a spending cap, and its own wallet.</div><div class="pat-d">AWS gave each agent its own IAM identity with short-lived credentials and spending limits at re:Invent, and Coinbase shipped Wallet MCP to let agents move money from self-custody wallets. The agent is no longer a session — it's a legal principal with a budget.</div></div>
+        
+        <div class="pat"><div class="pat-tag">Global</div><div class="pat-h">AI video just crossed 45 seconds with native sound in a single pass.</div><div class="pat-d"><b>Alibaba's HappyWan</b> on fal generates <b>45 seconds of 1080p video with native dialogue and sound effects</b> starting at <b>$0.05 per second</b>. The 'but can it do a full ad?' objection died this week.</div></div>
+        
+        <div class="pat" style="padding-bottom:2px"><div class="pat-tag">GCC · our region</div><div class="pat-h">The UAE just legislated AI accountability before anyone else wrote the rulebook.</div><div class="pat-d">The federal Decree-Law mandates human oversight for every government AI system and the new <b>Mira Lab</b> opens a public sandbox at <b>GITEX 2026</b> for citizens to co-design them. Compliance is now a GCC pitch requirement, not a bonus clause.</div></div>
+        
+      </div>
+
+      <div class="sec"><div class="sec-rule"><span class="sec-no">VIII</span><span class="sec-t">Action <em>Plan</em></span><span class="sec-l"></span></div><div class="sec-k">what the team starts now</div></div>
+
+      <div class="glass" style="padding:8px 22px">
+        
+        <div class="ti"><div class="ti-n">i</div><div><div class="ti-t">Port the video lane onto HappyWan while fal still has first-mover pricing.</div><div class="ti-d">Alibaba&#39;s new 45-second-with-sound endpoint is on fal at $0.05 per second — the production team should build one GCC-ready template this week and reprice the short-form video SKU before the next pitch cycle.</div></div></div>
+        
+        <div class="ti"><div class="ti-n">ii</div><div><div class="ti-t">Stand up Qwen4-35B-A3B as the house sovereign model.</div><div class="ti-d">Apache 2.0, 1M context, day-one llama.cpp — R&amp;D should spin it up on-prem and attach it to the GCC government-bid pitch deck as the &#39;runs without a US API&#39; answer.</div></div></div>
+        
+        <div class="ti"><div class="ti-n">iii</div><div><div class="ti-t">Rewrite every always-on agent SOW with identity, caps, and wallet keys.</div><div class="ti-d">AWS, Coinbase, and the UAE decree all point the same direction: agents need per-agent IAM, spending limits, and audit signatures. The legal and delivery functions should bake those three clauses into the template this week.</div></div></div>
+        
+        <div class="ti" style="padding-bottom:8px"><div class="ti-n">iv</div><div><div class="ti-t">Open a Mira Lab channel while GITEX is still on the floor.</div><div class="ti-d">The UAE just opened a public sandbox for AI-powered government services with an invitation to co-design. The partnerships function should file a proposal before the hall closes Friday — three ARlab-shaped demos with a GCC civic use case.</div></div></div>
+        
+      </div>
+
+    </div>
+
+    <div class="foot">
+      <div class="fb">AR<em>LAB</em></div>
+      <div class="fn">Wissam's Newsletter<br>08 · 12 · 2026 &mdash; Content Ops</div>
+    </div>
+
+  </div>
+</div>
+    </div>
     <div class="panel" data-iso="2026-11-24">
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,400&family=Inter:wght@300;400;500&display=swap');

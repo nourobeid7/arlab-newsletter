@@ -1,0 +1,223 @@
+{
+  "action_plan": [
+    {
+      "numeral": "i",
+      "title": "Port the video lane onto HappyWan while fal still has first-mover pricing.",
+      "body": "Alibaba's new 45-second-with-sound endpoint is on fal at $0.05 per second — the production team should build one GCC-ready template this week and reprice the short-form video SKU before the next pitch cycle."
+    },
+    {
+      "numeral": "ii",
+      "title": "Stand up Qwen4-35B-A3B as the house sovereign model.",
+      "body": "Apache 2.0, 1M context, day-one llama.cpp — R&D should spin it up on-prem and attach it to the GCC government-bid pitch deck as the 'runs without a US API' answer."
+    },
+    {
+      "numeral": "iii",
+      "title": "Rewrite every always-on agent SOW with identity, caps, and wallet keys.",
+      "body": "AWS, Coinbase, and the UAE decree all point the same direction: agents need per-agent IAM, spending limits, and audit signatures. The legal and delivery functions should bake those three clauses into the template this week."
+    },
+    {
+      "numeral": "iv",
+      "title": "Open a Mira Lab channel while GITEX is still on the floor.",
+      "body": "The UAE just opened a public sandbox for AI-powered government services with an invitation to co-design. The partnerships function should file a proposal before the hall closes Friday — three ARlab-shaped demos with a GCC civic use case."
+    }
+  ],
+  "coming_next": [
+    {
+      "category": "Smart Glasses",
+      "headline": "Xiaomi puts the Ray-Ban Meta on notice with 4K vlogging and eye tracking.",
+      "body": "The <b>Xiaomi AI Glasses Pro</b> launches <b>Dec 10</b> with a bigger sensor, on-device eye tracking, and 4K video capture — the first serious Chinese answer to the Meta-EssilorLuxottica lock-in."
+    },
+    {
+      "category": "Sovereign AI",
+      "headline": "HUMAIN's full AI stack goes live in Saudi this month.",
+      "body": "The HUMAIN leadership telegraphed a <b>December</b> rollout of its enterprise AI stack ahead of a <b>HUMAIN+ consumer launch in Q1 2027</b> — the sovereign customer is about to start buying."
+    },
+    {
+      "category": "AI Video",
+      "headline": "ByteDance drops Seedance 3.0 before year-end.",
+      "body": "ByteDance is reportedly staging a late-December release of <b>Seedance 3.0</b> on Volcengine and BytePlus, pushing the 4K film-grade lane one more notch past HappyWan."
+    },
+    {
+      "category": "Hardware",
+      "headline": "CES 2027 turns Las Vegas into a humanoid-robot showroom.",
+      "body": "<b>Jan 6–9</b> in Vegas — LG, Hitachi, and a wave of Chinese labs are staging 'physical AI' demos, which will reset what Riyadh and Dubai clients ask for in Q1."
+    }
+  ],
+  "date_display": "08 · 12 · 2026",
+  "first_of_kind": [
+    {
+      "name": "SplatWAM — Splatting World Action Models for Real-Time 3D Imagination",
+      "tag": "Research",
+      "body": "A world-action model that renders future rollouts as <b>3D Gaussian splats in real time</b>, so an agent can 'imagine' a scene it can also render inside a browser. This is the shortest line we've seen between a world model and the ARlab web-3D stack.",
+      "link_url": "https://arxiv.org/abs/2611.33467",
+      "link_text": "arxiv.org"
+    },
+    {
+      "name": "GaussianDiT — 3D Gaussian scene generation via spatial latent diffusion",
+      "tag": "Research",
+      "body": "First diffusion-transformer that generates native 3D Gaussian scenes without reconstructing a radiance field first — a cleaner route to <b>text-to-splat</b> than anything in the Three.js pipeline today. Published Dec 1, with a project page and code drops.",
+      "link_url": "https://runyiyang.github.io/GaussianDiT/",
+      "link_text": "runyiyang.github.io"
+    },
+    {
+      "name": "Molmo 3 — Ai2's open 3D-aware vision model",
+      "tag": "Open weights",
+      "body": "A <b>4B and 8B open-weight</b> vision-language family that reads depth and spatial structure, with <b>98.2% on robot-manipulation grounding</b> and native Hugging Face integration. Runs on a single GPU — perfect for the on-site, offline-mirror brand installations.",
+      "link_url": "https://huggingface.co/allenai/Molmo3-8B",
+      "link_text": "huggingface.co"
+    },
+    {
+      "name": "Amazon Ergo — Amazon's first open-weight model",
+      "tag": "Open weights",
+      "body": "A <b>1.1-trillion-parameter</b> agentic MoE (55B active) with a 1M-token window, shipped Dec 1 under the Ergo Open-Weights License with official MXFP4/MXFP8/BF16 variants. Runs at <b>2,200 tokens/sec</b> on Trainium — the first time AWS has fielded a weights-out answer to Qwen and Ergo-scale Chinese models.",
+      "link_url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "link_text": "huggingface.co"
+    }
+  ],
+  "partners": [
+    {
+      "category": "AI Video",
+      "name": "Higgsfield",
+      "body": "Closing in on a <b>$15B</b> valuation this week as its Series B tops $1.5B — their editing-grade video model is the one agencies in the Gulf are already quietly licensing."
+    },
+    {
+      "category": "World Models",
+      "name": "Odyssey",
+      "body": "Their foundation world model now controls robots, vehicles, and drones in real time — a natural partner for Qiddiya-style simulation and location-based entertainment pitches."
+    },
+    {
+      "category": "Sovereign AI",
+      "name": "Aleria",
+      "body": "Just signed a nine-figure deal to run VAST's AI OS inside every sovereign AI factory it builds — the kind of infra partner that can land under a HUMAIN or G42 flag."
+    },
+    {
+      "category": "Gaussian Splats",
+      "name": "SculptForge",
+      "body": "0.9.x now trains Gaussian splats from a phone video with a brush — the fastest path to turn a client's brand space into a browser-shippable splat scene."
+    },
+    {
+      "category": "WebGPU 3D",
+      "name": "SuperSplat / PlayCanvas",
+      "body": "Their free WebGPU splat editor with streaming is the cleanest tool for hand-off between a site and a Vision Pro / Quest install — perfect for immersive brand sites."
+    },
+    {
+      "category": "Open 3D Vision",
+      "name": "Ai2 (Molmo 3)",
+      "body": "A non-profit shipping open 3D-aware vision models that beat Gemini on depth on their own tests — a safer, auditable backbone for government-adjacent installations."
+    }
+  ],
+  "patterns": [
+    {
+      "tag": "Global",
+      "headline": "The open-weight race just flipped Western — three sovereign-grade models shipped in one week.",
+      "body": "<b>Amazon Ergo</b>, <b>Qwen4-35B-A3B</b> and <b>MiniMax M4</b> all landed between Dec 1 and Dec 4, with Ergo being Amazon's first ever weights-out release. The 'open means Chinese' shorthand of 2025 is over; from this week, buyers choose between three legal regimes, not two."
+    },
+    {
+      "tag": "Global",
+      "headline": "Every AI agent now needs an identity, a spending cap, and its own wallet.",
+      "body": "AWS gave each agent its own IAM identity with short-lived credentials and spending limits at re:Invent, and Coinbase shipped Wallet MCP to let agents move money from self-custody wallets. The agent is no longer a session — it's a legal principal with a budget."
+    },
+    {
+      "tag": "Global",
+      "headline": "AI video just crossed 45 seconds with native sound in a single pass.",
+      "body": "<b>Alibaba's HappyWan</b> on fal generates <b>45 seconds of 1080p video with native dialogue and sound effects</b> starting at <b>$0.05 per second</b>. The 'but can it do a full ad?' objection died this week."
+    },
+    {
+      "tag": "GCC · our region",
+      "headline": "The UAE just legislated AI accountability before anyone else wrote the rulebook.",
+      "body": "The federal Decree-Law mandates human oversight for every government AI system and the new <b>Mira Lab</b> opens a public sandbox at <b>GITEX 2026</b> for citizens to co-design them. Compliance is now a GCC pitch requirement, not a bonus clause."
+    }
+  ],
+  "signals": [
+    {
+      "headline": "Amazon shipped its first open-weight model and put a US flag back on the leaderboard.",
+      "body": "<b>Amazon Ergo</b> dropped Dec 1 at AWS re:Invent — a <b>1.1-trillion-parameter</b> agentic MoE (55B active, 1M context) with official MXFP4, MXFP8 and BF16 weights on Hugging Face and inference at <b>2,200 tokens/sec</b> on Trainium. For the first time a US hyperscaler is competing with Qwen and MiniMax on the open-weights board, not on a closed API.",
+      "arlab_use": "add ergo as the fallback sovereign lane on every gcc rfp."
+    },
+    {
+      "headline": "Alibaba's HappyWan generates 45-second AI video with native sound in one pass.",
+      "body": "Alibaba's <b>HappyWan</b> launched Dec 8 on fal at <b>$0.05 per second</b> — up to <b>45 seconds of 1080p video with dialogue, music, and sound effects generated jointly</b>, no separate audio step. That is longer than the average Instagram ad and cheaper than hiring a voice actor for one.",
+      "arlab_use": "reprice the short-form video sku around a 45-second hero."
+    },
+    {
+      "headline": "Alibaba opened the Qwen4 generation under Apache 2.0.",
+      "body": "<b>Qwen4-35B-A3B</b> landed Dec 4 as the first open-weights Qwen4 model — Apache 2.0, <b>1M-token context</b>, day-one llama.cpp support and official quants. It is the first genuinely production-grade frontier model that we can run on-prem for a Saudi ministry without a US cloud contract in sight.",
+      "arlab_use": "make qwen4-35b the default on-prem model in the pitch deck."
+    },
+    {
+      "headline": "AWS gave every AI agent its own IAM identity and spending limit.",
+      "body": "At re:Invent on Dec 2, <b>Amazon Bedrock AgentCore</b> previewed per-agent IAM identities with attestation, short-lived credentials and spending caps enforced at the runtime. Agents are no longer users borrowing a session — they are legal principals with their own line of credit.",
+      "arlab_use": "ship a per-agent iam clause in every always-on sow this week."
+    },
+    {
+      "headline": "The UAE put AI governance into federal law and opened a public lab the same day.",
+      "body": "On Dec 8 the UAE issued a <b>Federal Decree-Law regulating AI systems in federal entities</b> with mandatory human oversight, and launched <b>Mira Lab</b> at GITEX to let the public shape AI-powered government services. Dubai simultaneously showcased AI villa permits issued 'in seconds.' Compliance is now a line item in every GCC government pitch.",
+      "arlab_use": "add a 'mira-compliant' tier to the government pitch tree."
+    },
+    {
+      "headline": "Higgsfield is closing on a $15B valuation — the AI video stack keeps minting unicorns.",
+      "body": "<b>Higgsfield</b> is nearing a <b>$15B</b> valuation this week on a Series B extension past <b>$1.5B</b>, roughly <b>3× its August mark</b>. The capital stack behind generative video now rivals the model labs — which means our partner leverage is still growing, not peaking.",
+      "arlab_use": "lock a creator-tier deal with higgsfield before the price resets."
+    }
+  ],
+  "tools": [
+    {
+      "numeral": "i",
+      "name": "Alibaba HappyWan on fal",
+      "body": "45-second 1080p video generation with native dialogue, music and SFX, priced at $0.05/sec — the new short-form spec for brand reels.",
+      "link_url": "https://fal.ai/models/fal-ai/happywan"
+    },
+    {
+      "numeral": "ii",
+      "name": "Qwen4-35B-A3B",
+      "body": "Apache 2.0 open weights, 1M-token context, day-one llama.cpp — the cleanest mid-size model to run on a sovereign box for a GCC ministry pitch.",
+      "link_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "numeral": "iii",
+      "name": "Amazon Ergo",
+      "body": "Amazon's first open-weight model (1.1T / 55B active) with a Trainium speed pass and an agentic coding bent — strong backbone for always-on brand agents.",
+      "link_url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "numeral": "iv",
+      "name": "Molmo 3 (Ai2)",
+      "body": "Open 4B/8B vision-language models with depth and 3D grounding that run on a single GPU — ideal for offline-mirror installations and smart-glass prototypes.",
+      "link_url": "https://huggingface.co/allenai/Molmo3-8B"
+    },
+    {
+      "numeral": "v",
+      "name": "Vibe by Mistral (ex-Le Chat)",
+      "body": "Mistral just rebuilt its consumer app around the <b>Managed Agents</b> stack — now the fastest way to spin a client-branded consumer agent with EU-hosted compliance.",
+      "link_url": "https://chat.mistral.ai/"
+    },
+    {
+      "numeral": "vi",
+      "name": "ElevenLabs Flows (video + voice design)",
+      "body": "Flows now includes a <b>full in-canvas video editor and voice-design node</b> — a single API call runs a whole audio-to-video pipeline, good enough to script interactive brand kiosks.",
+      "link_url": "https://elevenlabs.io/flows"
+    }
+  ],
+  "undisclosed": [
+    {
+      "name": "Tencent Hunyuan — HY4 default by 2027",
+      "classification": "Restricted",
+      "body": "An internal Tencent memo slashes the external-model quota for its product teams to <b>10%</b> and mandates <b>HY4 as the company-wide default by 2027</b>. The second-largest cloud in APAC is quietly closing its gate to OpenAI and Anthropic — expect Tencent-flavoured pricing to show up in our Gulf partners' RFPs within a quarter."
+    },
+    {
+      "name": "Aleria — nine-figure VAST factory deal",
+      "classification": "Emerging",
+      "body": "On Dec 8 <b>Aleria</b> committed to run the <b>VAST AI Operating System</b> inside every sovereign AI factory it builds — a nine-figure, multi-year lock-in that signals the sovereign-AI buyers are standardising on a single OS layer. The window to be the approved creative vendor on that stack is narrow."
+    },
+    {
+      "name": "Nvidia — the lawyer is in the subpoena chair",
+      "classification": "Confidential",
+      "body": "Jensen Huang's brief, unannounced walk-on at GTC DC on Dec 2 was overshadowed by a <b>fresh subpoena targeting Nvidia's top lawyer</b> over chip-smuggling to China. The optics around sanctioned compute just got harder for every GCC deployment that touches a Blackwell box."
+    },
+    {
+      "name": "Meta Muse Charm — reviewers say the app already does the job",
+      "classification": "Eyes only",
+      "body": "The <b>$299 Muse Charm</b> started shipping Dec 1 with 12 months of Verizon 5G, but early reviews conclude it <b>offers little beyond Meta's smartphone app</b> and skips calls and video chat. A quiet signal that the 'post-phone AI gadget' category is not yet real — but the brand-pendant form factor is now cheap to fork."
+    }
+  ]
+}
